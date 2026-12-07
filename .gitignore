@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Django
+db.sqlite3
+db.sqlite3-journal
+staticfiles/
+
+# devenv / direnv
+.devenv*
+devenv.local.nix
+.direnv/
+
+# Local environment and OS files
+.env
+.DS_Store
+
+# Claude Code
+CLAUDE.md
