@@ -32,12 +32,16 @@ With [direnv](https://direnv.net), run `direnv allow` once and the environment l
 
 ## Usage
 
+- **Search page**: <http://localhost:8742/>. Search products by description and filter them by category and tags.
 - **Admin**: <http://localhost:8742/admin/>, username `admin`, password `admin`. Categories, tags and products are managed there.
 
 ## Assumptions
 
 - A product has one category and any number of tags.
-- The settings and the `admin` account are for local development only.
+- Search is a case-insensitive match on the product description only.
+- Selecting several tags shows the products that have all of them.
+- Search, category and tags combine: a product must match every one that is set.
+- Results are paginated, 10 per page.
 
 ## AI usage
 

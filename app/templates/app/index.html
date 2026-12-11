@@ -2,4 +2,50 @@
 
 {% block content %}
   <h1>Product Catalog</h1>
+
+  <form method="get">
+    {{ form.as_div }}
+    <button type="submit">Search</button>
+    <a href="{% url 'app:index' %}">Clear</a>
+  </form>
+
+  {% if page_obj.object_list %}
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Category</th>
+          <th>Tags</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for product in page_obj %}
+          <tr>
+            <td>{{ product.name }}</td>
+            <td>{{ product.category.name }}</td>
+            <td>{{ product.tags.all|join:', ' }}</td>
+            <td>{{ product.description }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+
+    <nav>
+      {% if page_obj.has_previous %}
+        <a href="{% querystring page=page_obj.previous_page_number %}" aria-label="Previous page">&larr;</a>
+      {% else %}
+        <span>&larr;</span>
+      {% endif %}
+      Showing {{ page_obj.start_index }}–{{ page_obj.end_index }}
+      of {{ page_obj.paginator.count }}
+      {% if page_obj.has_next %}
+        <a href="{% querystring page=page_obj.next_page_number %}" aria-label="Next page">&rarr;</a>
+      {% else %}
+        <span>&rarr;</span>
+      {% endif %}
+    </nav>
+  {% else %}
+    <p>No products match.</p>
+  {% endif %}
 {% endblock %}

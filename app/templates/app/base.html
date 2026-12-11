@@ -4,6 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% block title %}Product Catalog{% endblock %}</title>
+  <style>
+    body { max-width: 60rem; margin: 2rem auto; padding: 0 1rem; }
+    form { display: flex; flex-wrap: wrap; gap: 1rem; }
+    #id_tags { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+    table { width: 100%; border-collapse: collapse; margin-top: 1.5rem; }
+    th, td { padding: 0.5rem; text-align: left; vertical-align: top; }
+    nav { display: flex; justify-content: center; gap: 1rem; margin-top: 1.5rem; }
+    nav a { text-decoration: none; }
+    nav span { color: gray; }
+  </style>
 </head>
 <body>
   <main>
