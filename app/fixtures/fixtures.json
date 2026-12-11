@@ -15,5 +15,449 @@
     "groups": [],
     "user_permissions": []
   }
+},
+{
+  "model": "app.category",
+  "pk": "1c2c08b8-1da4-4d63-bd58-8416bcd493c2",
+  "fields": {
+    "name": "Office",
+    "created_at": "2026-12-11T13:14:44.883Z",
+    "updated_at": "2026-12-11T13:14:44.883Z"
+  }
+},
+{
+  "model": "app.category",
+  "pk": "75970030-ac21-47e0-ab3e-992f9cd5278b",
+  "fields": {
+    "name": "Outdoors",
+    "created_at": "2026-12-11T13:14:44.882Z",
+    "updated_at": "2026-12-11T13:14:44.882Z"
+  }
+},
+{
+  "model": "app.category",
+  "pk": "d00c51e7-d454-43a8-8d10-b0b21a96cf9c",
+  "fields": {
+    "name": "Electronics",
+    "created_at": "2026-12-11T13:14:44.876Z",
+    "updated_at": "2026-12-11T13:14:44.876Z"
+  }
+},
+{
+  "model": "app.category",
+  "pk": "dfd73f6c-e88a-4a41-88c7-5d85e2a0b35e",
+  "fields": {
+    "name": "Fitness",
+    "created_at": "2026-12-11T13:14:44.885Z",
+    "updated_at": "2026-12-11T13:14:44.885Z"
+  }
+},
+{
+  "model": "app.category",
+  "pk": "e11ca852-58ef-4bf6-9b36-dfdec0a5f48b",
+  "fields": {
+    "name": "Kitchen",
+    "created_at": "2026-12-11T13:14:44.880Z",
+    "updated_at": "2026-12-11T13:14:44.880Z"
+  }
+},
+{
+  "model": "app.tag",
+  "pk": "108a96fd-c8e6-437c-8511-e155551a6ae5",
+  "fields": {
+    "name": "gift",
+    "created_at": "2026-12-11T13:14:44.900Z",
+    "updated_at": "2026-12-11T13:14:44.900Z"
+  }
+},
+{
+  "model": "app.tag",
+  "pk": "282d8d26-4b87-491b-bfb1-9314c4caf8bf",
+  "fields": {
+    "name": "eco-friendly",
+    "created_at": "2026-12-11T13:14:44.894Z",
+    "updated_at": "2026-12-11T13:14:44.894Z"
+  }
+},
+{
+  "model": "app.tag",
+  "pk": "6265ed7f-c38c-43dc-a1a9-8bb9dc0a3b23",
+  "fields": {
+    "name": "lightweight",
+    "created_at": "2026-12-11T13:14:44.893Z",
+    "updated_at": "2026-12-11T13:14:44.893Z"
+  }
+},
+{
+  "model": "app.tag",
+  "pk": "792abbe4-61c0-494f-850b-97ff76f67e5c",
+  "fields": {
+    "name": "rechargeable",
+    "created_at": "2026-12-11T13:14:44.891Z",
+    "updated_at": "2026-12-11T13:14:44.891Z"
+  }
+},
+{
+  "model": "app.tag",
+  "pk": "7becccc4-bfbc-47cd-9139-e618a879ef42",
+  "fields": {
+    "name": "bestseller",
+    "created_at": "2026-12-11T13:14:44.899Z",
+    "updated_at": "2026-12-11T13:14:44.899Z"
+  }
+},
+{
+  "model": "app.tag",
+  "pk": "a2b9e5b6-f898-4b7c-9df3-5532f42bf9c3",
+  "fields": {
+    "name": "compact",
+    "created_at": "2026-12-11T13:14:44.897Z",
+    "updated_at": "2026-12-11T13:14:44.897Z"
+  }
+},
+{
+  "model": "app.tag",
+  "pk": "c28dd115-b4a3-4f03-8063-7a0080c8d3c7",
+  "fields": {
+    "name": "waterproof",
+    "created_at": "2026-12-11T13:14:44.888Z",
+    "updated_at": "2026-12-11T13:14:44.888Z"
+  }
+},
+{
+  "model": "app.tag",
+  "pk": "c7032061-bc78-4bac-b543-85f0c8233775",
+  "fields": {
+    "name": "portable",
+    "created_at": "2026-12-11T13:14:44.890Z",
+    "updated_at": "2026-12-11T13:14:44.890Z"
+  }
+},
+{
+  "model": "app.tag",
+  "pk": "d7259e3f-4dfe-4b43-b230-177cf74666bc",
+  "fields": {
+    "name": "wireless",
+    "created_at": "2026-12-11T13:14:44.887Z",
+    "updated_at": "2026-12-11T13:14:44.887Z"
+  }
+},
+{
+  "model": "app.tag",
+  "pk": "f8f41dac-adf6-42d0-84c1-1ae4f8ac46af",
+  "fields": {
+    "name": "durable",
+    "created_at": "2026-12-11T13:14:44.896Z",
+    "updated_at": "2026-12-11T13:14:44.896Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": "1090591f-6bd4-4a36-9667-9d63afc12b23",
+  "fields": {
+    "name": "Bluetooth Speaker",
+    "description": "Portable wireless speaker with 12 hours of battery life and a waterproof shell.",
+    "category": "d00c51e7-d454-43a8-8d10-b0b21a96cf9c",
+    "created_at": "2026-12-11T13:14:44.902Z",
+    "updated_at": "2026-12-11T13:14:44.902Z",
+    "tags": [
+      "c7032061-bc78-4bac-b543-85f0c8233775",
+      "792abbe4-61c0-494f-850b-97ff76f67e5c",
+      "c28dd115-b4a3-4f03-8063-7a0080c8d3c7",
+      "d7259e3f-4dfe-4b43-b230-177cf74666bc"
+    ]
+  }
+},
+{
+  "model": "app.product",
+  "pk": "186a2f94-5dbe-4bca-9f6d-77da9c5a3faa",
+  "fields": {
+    "name": "Ergonomic Mouse",
+    "description": "Wireless vertical mouse that reduces wrist strain during long workdays.",
+    "category": "1c2c08b8-1da4-4d63-bd58-8416bcd493c2",
+    "created_at": "2026-12-11T13:14:44.936Z",
+    "updated_at": "2026-12-11T13:14:44.936Z",
+    "tags": [
+      "7becccc4-bfbc-47cd-9139-e618a879ef42",
+      "a2b9e5b6-f898-4b7c-9df3-5532f42bf9c3",
+      "d7259e3f-4dfe-4b43-b230-177cf74666bc"
+    ]
+  }
+},
+{
+  "model": "app.product",
+  "pk": "1aaf1b9c-ba2c-4042-9749-0637b7481b11",
+  "fields": {
+    "name": "Dumbbell Set",
+    "description": "Pair of durable cast iron dumbbells with a textured grip.",
+    "category": "dfd73f6c-e88a-4a41-88c7-5d85e2a0b35e",
+    "created_at": "2026-12-11T13:14:44.950Z",
+    "updated_at": "2026-12-11T13:14:44.950Z",
+    "tags": [
+      "f8f41dac-adf6-42d0-84c1-1ae4f8ac46af"
+    ]
+  }
+},
+{
+  "model": "app.product",
+  "pk": "4b2dfd0f-9a62-4037-ac97-b4a11a46429d",
+  "fields": {
+    "name": "Reusable Coffee Cup",
+    "description": "Eco-friendly insulated cup that keeps coffee hot for four hours.",
+    "category": "e11ca852-58ef-4bf6-9b36-dfdec0a5f48b",
+    "created_at": "2026-12-11T13:14:44.921Z",
+    "updated_at": "2026-12-11T13:14:44.921Z",
+    "tags": [
+      "282d8d26-4b87-491b-bfb1-9314c4caf8bf",
+      "108a96fd-c8e6-437c-8511-e155551a6ae5",
+      "c7032061-bc78-4bac-b543-85f0c8233775"
+    ]
+  }
+},
+{
+  "model": "app.product",
+  "pk": "503b2d79-697c-4b2f-8692-649a0cca7e0c",
+  "fields": {
+    "name": "Whiteboard",
+    "description": "Magnetic whiteboard with a tray, four markers and an eraser.",
+    "category": "1c2c08b8-1da4-4d63-bd58-8416bcd493c2",
+    "created_at": "2026-12-11T13:14:44.941Z",
+    "updated_at": "2026-12-11T13:14:44.941Z",
+    "tags": []
+  }
+},
+{
+  "model": "app.product",
+  "pk": "5447cb91-c501-4d57-879c-abe70f7e000f",
+  "fields": {
+    "name": "Mechanical Keyboard",
+    "description": "Wireless keyboard with tactile switches and a rechargeable battery.",
+    "category": "1c2c08b8-1da4-4d63-bd58-8416bcd493c2",
+    "created_at": "2026-12-11T13:14:44.933Z",
+    "updated_at": "2026-12-11T13:14:44.933Z",
+    "tags": [
+      "792abbe4-61c0-494f-850b-97ff76f67e5c",
+      "d7259e3f-4dfe-4b43-b230-177cf74666bc"
+    ]
+  }
+},
+{
+  "model": "app.product",
+  "pk": "5711c5cd-b667-442e-95b2-6e8b31b597f6",
+  "fields": {
+    "name": "USB-C Charger",
+    "description": "Compact 65 watt wall charger with two ports for a laptop and a phone.",
+    "category": "d00c51e7-d454-43a8-8d10-b0b21a96cf9c",
+    "created_at": "2026-12-11T13:14:44.908Z",
+    "updated_at": "2026-12-11T13:14:44.908Z",
+    "tags": [
+      "a2b9e5b6-f898-4b7c-9df3-5532f42bf9c3",
+      "c7032061-bc78-4bac-b543-85f0c8233775"
+    ]
+  }
+},
+{
+  "model": "app.product",
+  "pk": "620cbc71-8262-474d-a78a-202eff17141c",
+  "fields": {
+    "name": "Hiking Backpack",
+    "description": "Durable 40 litre backpack with a rain cover and padded hip belt.",
+    "category": "75970030-ac21-47e0-ab3e-992f9cd5278b",
+    "created_at": "2026-12-11T13:14:44.926Z",
+    "updated_at": "2026-12-11T13:14:44.926Z",
+    "tags": [
+      "f8f41dac-adf6-42d0-84c1-1ae4f8ac46af",
+      "c28dd115-b4a3-4f03-8063-7a0080c8d3c7"
+    ]
+  }
+},
+{
+  "model": "app.product",
+  "pk": "6d04b6a9-d3a6-4c29-8654-25a8d835f0c9",
+  "fields": {
+    "name": "Resistance Bands",
+    "description": "Set of five compact bands for strength training at home or while travelling.",
+    "category": "dfd73f6c-e88a-4a41-88c7-5d85e2a0b35e",
+    "created_at": "2026-12-11T13:14:44.948Z",
+    "updated_at": "2026-12-11T13:14:44.948Z",
+    "tags": [
+      "a2b9e5b6-f898-4b7c-9df3-5532f42bf9c3",
+      "6265ed7f-c38c-43dc-a1a9-8bb9dc0a3b23",
+      "c7032061-bc78-4bac-b543-85f0c8233775"
+    ]
+  }
+},
+{
+  "model": "app.product",
+  "pk": "7fd9a859-0cf6-4bb1-bb17-7cea75001c8d",
+  "fields": {
+    "name": "Headlamp",
+    "description": "Rechargeable headlamp with a bright beam and a waterproof body for night hikes.",
+    "category": "75970030-ac21-47e0-ab3e-992f9cd5278b",
+    "created_at": "2026-12-11T13:14:44.928Z",
+    "updated_at": "2026-12-11T13:14:44.928Z",
+    "tags": [
+      "a2b9e5b6-f898-4b7c-9df3-5532f42bf9c3",
+      "6265ed7f-c38c-43dc-a1a9-8bb9dc0a3b23",
+      "792abbe4-61c0-494f-850b-97ff76f67e5c",
+      "c28dd115-b4a3-4f03-8063-7a0080c8d3c7"
+    ]
+  }
+},
+{
+  "model": "app.product",
+  "pk": "82c5a5c3-92b2-447b-956b-b075ee86c7f4",
+  "fields": {
+    "name": "Cast Iron Skillet",
+    "description": "Durable 26 cm cast iron skillet that holds heat evenly on any hob.",
+    "category": "e11ca852-58ef-4bf6-9b36-dfdec0a5f48b",
+    "created_at": "2026-12-11T13:14:44.913Z",
+    "updated_at": "2026-12-11T13:14:44.913Z",
+    "tags": [
+      "7becccc4-bfbc-47cd-9139-e618a879ef42",
+      "f8f41dac-adf6-42d0-84c1-1ae4f8ac46af"
+    ]
+  }
+},
+{
+  "model": "app.product",
+  "pk": "82ccef3e-13f0-4aa4-a49f-e505c4af623f",
+  "fields": {
+    "name": "Two-Person Tent",
+    "description": "Lightweight waterproof tent that pitches in ten minutes and packs down small.",
+    "category": "75970030-ac21-47e0-ab3e-992f9cd5278b",
+    "created_at": "2026-12-11T13:14:44.923Z",
+    "updated_at": "2026-12-11T13:14:44.923Z",
+    "tags": [
+      "6265ed7f-c38c-43dc-a1a9-8bb9dc0a3b23",
+      "c7032061-bc78-4bac-b543-85f0c8233775",
+      "c28dd115-b4a3-4f03-8063-7a0080c8d3c7"
+    ]
+  }
+},
+{
+  "model": "app.product",
+  "pk": "8b05eb51-f3f0-43a9-a7aa-40bfe3e34d59",
+  "fields": {
+    "name": "Yoga Mat",
+    "description": "Lightweight non-slip mat made from eco-friendly natural rubber.",
+    "category": "dfd73f6c-e88a-4a41-88c7-5d85e2a0b35e",
+    "created_at": "2026-12-11T13:14:44.943Z",
+    "updated_at": "2026-12-11T13:14:44.943Z",
+    "tags": [
+      "282d8d26-4b87-491b-bfb1-9314c4caf8bf",
+      "6265ed7f-c38c-43dc-a1a9-8bb9dc0a3b23",
+      "c7032061-bc78-4bac-b543-85f0c8233775"
+    ]
+  }
+},
+{
+  "model": "app.product",
+  "pk": "90eadbac-75bb-4f79-98f2-bbc84bbc1b09",
+  "fields": {
+    "name": "Noise-Cancelling Headphones",
+    "description": "Over-ear wireless headphones that block background noise on flights and commutes.",
+    "category": "d00c51e7-d454-43a8-8d10-b0b21a96cf9c",
+    "created_at": "2026-12-11T13:14:44.905Z",
+    "updated_at": "2026-12-11T13:14:44.905Z",
+    "tags": [
+      "7becccc4-bfbc-47cd-9139-e618a879ef42",
+      "792abbe4-61c0-494f-850b-97ff76f67e5c",
+      "d7259e3f-4dfe-4b43-b230-177cf74666bc"
+    ]
+  }
+},
+{
+  "model": "app.product",
+  "pk": "96009366-b002-4f56-b952-108d1277fbaa",
+  "fields": {
+    "name": "Bamboo Cutting Board",
+    "description": "Eco-friendly bamboo board with a juice groove, gentle on knife edges.",
+    "category": "e11ca852-58ef-4bf6-9b36-dfdec0a5f48b",
+    "created_at": "2026-12-11T13:14:44.919Z",
+    "updated_at": "2026-12-11T13:14:44.919Z",
+    "tags": [
+      "f8f41dac-adf6-42d0-84c1-1ae4f8ac46af",
+      "282d8d26-4b87-491b-bfb1-9314c4caf8bf"
+    ]
+  }
+},
+{
+  "model": "app.product",
+  "pk": "9e17d3c7-5e37-41e5-a698-05d2a5cae1cc",
+  "fields": {
+    "name": "E-Reader",
+    "description": "Lightweight e-reader with a glare-free screen and weeks of battery life.",
+    "category": "d00c51e7-d454-43a8-8d10-b0b21a96cf9c",
+    "created_at": "2026-12-11T13:14:44.911Z",
+    "updated_at": "2026-12-11T13:14:44.911Z",
+    "tags": [
+      "108a96fd-c8e6-437c-8511-e155551a6ae5",
+      "6265ed7f-c38c-43dc-a1a9-8bb9dc0a3b23",
+      "c7032061-bc78-4bac-b543-85f0c8233775",
+      "792abbe4-61c0-494f-850b-97ff76f67e5c"
+    ]
+  }
+},
+{
+  "model": "app.product",
+  "pk": "a6107682-714e-44de-a837-1ae4633003fa",
+  "fields": {
+    "name": "Camping Stove",
+    "description": "Compact gas stove that boils a litre of water in three minutes.",
+    "category": "75970030-ac21-47e0-ab3e-992f9cd5278b",
+    "created_at": "2026-12-11T13:14:44.931Z",
+    "updated_at": "2026-12-11T13:14:44.931Z",
+    "tags": [
+      "a2b9e5b6-f898-4b7c-9df3-5532f42bf9c3",
+      "c7032061-bc78-4bac-b543-85f0c8233775"
+    ]
+  }
+},
+{
+  "model": "app.product",
+  "pk": "c16a0550-3823-49d9-9787-e9fef04f3098",
+  "fields": {
+    "name": "Fitness Tracker",
+    "description": "Waterproof wristband that tracks steps, sleep and heart rate, with wireless sync.",
+    "category": "dfd73f6c-e88a-4a41-88c7-5d85e2a0b35e",
+    "created_at": "2026-12-11T13:14:44.945Z",
+    "updated_at": "2026-12-11T13:14:44.945Z",
+    "tags": [
+      "7becccc4-bfbc-47cd-9139-e618a879ef42",
+      "792abbe4-61c0-494f-850b-97ff76f67e5c",
+      "c28dd115-b4a3-4f03-8063-7a0080c8d3c7",
+      "d7259e3f-4dfe-4b43-b230-177cf74666bc"
+    ]
+  }
+},
+{
+  "model": "app.product",
+  "pk": "d63d458d-28c3-4c0c-97fd-bab84ad72b3e",
+  "fields": {
+    "name": "Standing Desk",
+    "description": "Height-adjustable desk with a durable steel frame and a bamboo top.",
+    "category": "1c2c08b8-1da4-4d63-bd58-8416bcd493c2",
+    "created_at": "2026-12-11T13:14:44.939Z",
+    "updated_at": "2026-12-11T13:14:44.939Z",
+    "tags": [
+      "f8f41dac-adf6-42d0-84c1-1ae4f8ac46af",
+      "282d8d26-4b87-491b-bfb1-9314c4caf8bf"
+    ]
+  }
+},
+{
+  "model": "app.product",
+  "pk": "faacc5f1-2f35-49ba-be02-e882980f8c6b",
+  "fields": {
+    "name": "Electric Kettle",
+    "description": "Cordless 1.7 litre kettle that boils quickly and switches off automatically.",
+    "category": "e11ca852-58ef-4bf6-9b36-dfdec0a5f48b",
+    "created_at": "2026-12-11T13:14:44.916Z",
+    "updated_at": "2026-12-11T13:14:44.916Z",
+    "tags": [
+      "7becccc4-bfbc-47cd-9139-e618a879ef42"
+    ]
+  }
 }
 ]
