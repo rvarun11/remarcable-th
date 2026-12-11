@@ -32,10 +32,11 @@ With [direnv](https://direnv.net), run `direnv allow` once and the environment l
 
 ## Usage
 
-- **Admin**: <http://localhost:8742/admin/>, username `admin`, password `admin`.
+- **Admin**: <http://localhost:8742/admin/>, username `admin`, password `admin`. Categories, tags and products are managed there.
 
 ## Assumptions
 
+- A product has one category and any number of tags.
 - The settings and the `admin` account are for local development only.
 
 ## AI usage
