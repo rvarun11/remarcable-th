@@ -44,4 +44,5 @@ With [direnv](https://direnv.net), run `direnv allow` once and the environment l
 - Results are paginated, 10 per page.
 
 ## AI usage
-
+- I used AI to initialize the project, help write the Django templates, create the fixtures & generate this README.
+- For tests, I designed the cases myself and used AI to generate the test data.
